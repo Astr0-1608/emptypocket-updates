@@ -1,1 +1,1 @@
-{"versionCode":14,"versionName":"2.3","apk":"https://raw.githubusercontent.com/Astr0-1608/emptypocket-updates/main/EmptyPocket.apk","notes":"Fixed: cashback and offer notifications no longer create a fake expense."}
+{"versionCode":15,"versionName":"2.4","apk":"https://raw.githubusercontent.com/Astr0-1608/emptypocket-updates/main/EmptyPocket.apk","notes":"Doubtful payments now ask Yes/No before deducting. New: Match balance on Accounts, and more UPI apps are recognised (CRED, Navi, super.money and more)."}
