@@ -1,1 +1,1 @@
-{"versionCode":19,"versionName":"2.8","apk":"https://raw.githubusercontent.com/Astr0-1608/emptypocket-updates/main/EmptyPocket.apk","notes":"Fixed: your account number is no longer read as money in SMS. Wrong entries can be removed from Transactions."}
+{"versionCode":20,"versionName":"2.9","apk":"https://raw.githubusercontent.com/Astr0-1608/emptypocket-updates/main/EmptyPocket.apk","notes":"Fixed: delete and clear-data confirmations work properly now."}
