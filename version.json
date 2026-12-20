@@ -1,1 +1,1 @@
-{"versionCode":20,"versionName":"2.9","apk":"https://raw.githubusercontent.com/Astr0-1608/emptypocket-updates/main/EmptyPocket.apk","notes":"Fixed: delete and clear-data confirmations work properly now."}
+{"versionCode":21,"versionName":"3.0","apk":"https://raw.githubusercontent.com/Astr0-1608/emptypocket-updates/main/EmptyPocket.apk","notes":"Fixed: importing old SMS no longer changes your current balance. If the balance ever looks wrong, home now shows a Match balance card."}
